@@ -18,6 +18,8 @@ The BSM Field Playbook puts those resources in one place and makes them free. A 
 
 ## What's Here
 
+Three guides are published so far. Rows marked *(coming soon)* are planned and not yet written.
+
 ### ✈️ Aviation [`/aviation`](./aviation/)
 
 Resources for FBOs, charter operators, flight schools, and maintenance shops.
