@@ -1,6 +1,6 @@
 # BSM Field Playbook
 
-Operational guides, checklists, and SOPs for aviation operators, restaurant owners, and skydiving dropzones — free to use, adapt, and improve.
+**Operational guides, checklists, and SOPs for aviation operators, restaurant owners, and skydiving dropzones — free to use, adapt, and improve.**
 
 Built and maintained by [Blue Skies Matter](https://www.blueskiesmatter.com) based on real work with real operators across the Pacific Northwest and beyond.
 
